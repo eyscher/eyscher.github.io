@@ -305,9 +305,6 @@ a.sheet:hover { filter: brightness(1.08); }
 .email { font-family: var(--display); font-size: clamp(20px, 2.6vw, 28px); font-weight: 650; font-stretch: 95%; user-select: all; overflow-wrap: anywhere; }
 .copied { font-family: var(--display); font-size: 14px; color: var(--ink-2); }
 
-footer { border-top: 1px solid var(--rule); padding-block: 32px 48px; font-family: var(--display); font-size: 14px; color: var(--ink-3); }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
-
 @media (max-width: 560px) {
   body { font-size: 18px; }
   .design { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -645,11 +642,6 @@ try { var savedTheme = localStorage.getItem("eys-theme"); if (savedTheme === "li
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Eitan Y. Scher</span>
-  </div>
-</footer>
 
 <script>
 (function () {
